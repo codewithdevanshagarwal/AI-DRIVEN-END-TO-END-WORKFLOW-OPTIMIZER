@@ -1,0 +1,19 @@
+# ── Core ──────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0       # ASGI server with reload support
+
+# ── MongoDB (async driver) ─────────────────────────────────────────────────
+motor>=3.4.0                    # Async MongoDB driver (built on PyMongo)
+pymongo>=4.7.0                  # Required by motor
+
+# ── Auth & Security ───────────────────────────────────────────────────────
+python-jose[cryptography]>=3.3.0  # JWT encode/decode
+passlib[bcrypt]>=1.7.4            # Password hashing
+
+# ── Config ────────────────────────────────────────────────────────────────
+pydantic-settings>=2.2.0        # .env loading + typed config
+python-dotenv>=1.0.0            # .env file support
+
+# ── Validation / Utilities ────────────────────────────────────────────────
+email-validator>=2.1.0          # Validates email fields in Pydantic schemas
+python-multipart>=0.0.9         # Required for form data (file uploads)
